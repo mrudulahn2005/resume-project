@@ -1,0 +1,18 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Large Hugging Face CSVs (>50 MB) - auto-downloaded/rebuilt by `python src/data_prep.py`
+data/raw/*.csv
+data/processed/*.csv
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

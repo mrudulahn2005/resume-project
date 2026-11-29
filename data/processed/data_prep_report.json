@@ -1,0 +1,261 @@
+{
+  "raw_audit": {
+    "raw_train_rows": 6241,
+    "raw_test_rows": 1759,
+    "raw_total_rows": 8000,
+    "raw_train_unique_resumes": 642,
+    "raw_test_unique_resumes": 477,
+    "raw_resume_overlap_train_test": 476,
+    "raw_jd_overlap_train_test": 0,
+    "raw_resume_issues": {
+      "null_count": 0,
+      "empty_or_ws": 0,
+      "has_non_ascii": 6847,
+      "has_ctrl_or_replacement": 25,
+      "has_mojibake": 18
+    },
+    "raw_jd_issues": {
+      "null_count": 0,
+      "empty_or_ws": 0,
+      "has_non_ascii": 20,
+      "has_ctrl_or_replacement": 0,
+      "has_mojibake": 0
+    },
+    "raw_exact_duplicate_rows": 1,
+    "raw_duplicate_pairs": 7,
+    "raw_length_stats": {
+      "resume": {
+        "char_percentiles": {
+          "0": 897.0,
+          "1": 1766.0,
+          "5": 2287.0,
+          "50": 5123.0,
+          "95": 12367.0,
+          "99": 16072.0,
+          "100": 25364.0
+        },
+        "word_percentiles": {
+          "0": 84.0,
+          "1": 182.0,
+          "5": 255.0,
+          "50": 618.0,
+          "95": 1591.0,
+          "99": 2130.0,
+          "100": 3134.0
+        },
+        "lt_20_words": 0,
+        "gt_1500_words": 469,
+        "gt_2000_words": 156
+      },
+      "jd": {
+        "char_percentiles": {
+          "0": 72.0,
+          "1": 238.0,
+          "5": 425.0,
+          "50": 2401.0,
+          "95": 5954.0,
+          "99": 7435.0,
+          "100": 8171.0
+        },
+        "word_percentiles": {
+          "0": 11.0,
+          "1": 33.0,
+          "5": 57.0,
+          "50": 326.0,
+          "95": 811.0,
+          "99": 1067.0,
+          "100": 1254.0
+        },
+        "lt_20_words": 23,
+        "gt_1500_words": 0,
+        "gt_2000_words": 0
+      }
+    }
+  },
+  "cleaned_audit": {
+    "dropped_empty_or_trivial": 0,
+    "exact_dups_removed": 1,
+    "conflicting_pairs_removed": 6,
+    "conflicting_rows_removed": 12,
+    "cleaned_total_rows": 7987,
+    "cleaned_unique_resumes": 643,
+    "cleaned_unique_jds": 351,
+    "cleaned_resume_issues": {
+      "null_count": 0,
+      "empty_or_ws": 0,
+      "has_non_ascii": 253,
+      "has_ctrl_or_replacement": 0,
+      "has_mojibake": 0
+    },
+    "cleaned_jd_issues": {
+      "null_count": 0,
+      "empty_or_ws": 0,
+      "has_non_ascii": 0,
+      "has_ctrl_or_replacement": 0,
+      "has_mojibake": 0
+    },
+    "cleaned_length_stats": {
+      "resume": {
+        "char_percentiles": {
+          "0": 897.0,
+          "1": 1765.0,
+          "5": 2260.0,
+          "50": 5106.0,
+          "95": 12367.0,
+          "99": 16098.0,
+          "100": 25364.0
+        },
+        "word_percentiles": {
+          "0": 84.0,
+          "1": 182.0,
+          "5": 257.0,
+          "50": 618.0,
+          "95": 1591.0,
+          "99": 2156.0,
+          "100": 3134.0
+        },
+        "lt_20_words": 0,
+        "gt_1500_words": 465,
+        "gt_2000_words": 152
+      },
+      "jd": {
+        "char_percentiles": {
+          "0": 72.0,
+          "1": 238.0,
+          "5": 422.0,
+          "50": 2401.0,
+          "95": 5954.0,
+          "99": 7434.0,
+          "100": 8169.0
+        },
+        "word_percentiles": {
+          "0": 11.0,
+          "1": 33.0,
+          "5": 57.0,
+          "50": 326.0,
+          "95": 811.0,
+          "99": 1067.0,
+          "100": 1254.0
+        },
+        "lt_20_words": 23,
+        "gt_1500_words": 0,
+        "gt_2000_words": 0
+      }
+    },
+    "cleaned_class_counts": {
+      "Unsuitable": 3993,
+      "Partially Suitable": 1998,
+      "Suitable": 1996
+    }
+  },
+  "leakage_free_split": {
+    "connected_components": 1,
+    "louvain_communities": 9,
+    "selected_test_community_idx": 0,
+    "total_dedup_rows": 7987,
+    "retained_rows": 7189,
+    "dropped_cross_edges": 798,
+    "retention_pct": 90.01,
+    "train_rows": 5783,
+    "test_rows": 1406,
+    "test_share_of_retained_pct": 19.56,
+    "train_unique_resumes": 525,
+    "test_unique_resumes": 118,
+    "train_unique_jds": 285,
+    "test_unique_jds": 66,
+    "resume_overlap_count": 0,
+    "jd_overlap_count": 0
+  },
+  "hf_train_class_counts": {
+    "Unsuitable": 2715,
+    "Suitable": 1559,
+    "Partially Suitable": 1509
+  },
+  "hf_test_class_counts": {
+    "Unsuitable": 626,
+    "Partially Suitable": 418,
+    "Suitable": 362
+  },
+  "synthetic_summary": {
+    "total_rows": 300,
+    "train_rows": 203,
+    "test_rows": 97,
+    "class_counts": {
+      "Partially Suitable": 114,
+      "Unsuitable": 105,
+      "Suitable": 81
+    },
+    "category_counts": {
+      "missing_info": 50,
+      "confirmed_mismatch": 50,
+      "emerging_skills": 50,
+      "cross_domain": 50,
+      "short_noisy": 50,
+      "overqualified": 50
+    },
+    "length_stats": {
+      "resume": {
+        "char_percentiles": {
+          "0": 116.0,
+          "1": 121.0,
+          "5": 129.0,
+          "50": 319.5,
+          "95": 975.0,
+          "99": 1004.0,
+          "100": 1037.0
+        },
+        "word_percentiles": {
+          "0": 10.0,
+          "1": 10.0,
+          "5": 12.0,
+          "50": 45.0,
+          "95": 126.0,
+          "99": 129.0,
+          "100": 133.0
+        },
+        "lt_20_words": 32,
+        "gt_1500_words": 0,
+        "gt_2000_words": 0
+      },
+      "jd": {
+        "char_percentiles": {
+          "0": 142.0,
+          "1": 151.0,
+          "5": 160.0,
+          "50": 265.0,
+          "95": 781.0,
+          "99": 791.0,
+          "100": 792.0
+        },
+        "word_percentiles": {
+          "0": 19.0,
+          "1": 20.0,
+          "5": 22.0,
+          "50": 37.0,
+          "95": 103.0,
+          "99": 105.0,
+          "100": 106.0
+        },
+        "lt_20_words": 1,
+        "gt_1500_words": 0,
+        "gt_2000_words": 0
+      }
+    }
+  },
+  "augmented_splits": {
+    "train_augmented_rows": 5986,
+    "test_augmented_rows": 1503,
+    "train_augmented_class_counts": {
+      "Unsuitable": 2787,
+      "Suitable": 1613,
+      "Partially Suitable": 1586
+    },
+    "test_augmented_class_counts": {
+      "Unsuitable": 659,
+      "Partially Suitable": 455,
+      "Suitable": 389
+    },
+    "resume_overlap_count": 0,
+    "jd_overlap_count": 0
+  }
+}
